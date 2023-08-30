@@ -12,7 +12,7 @@ En general, lo más complejo del desafío fue entender bien las instrucciones de
 Luego de completar el desafío, puedo decir que el mayor aprendizaje obtenido fue la capacidad de entender con mayor fluidez instrucciones de armado de vehículos autónomos relativamente simples.
 
 
-##Semana 3
+## Semana 3
 
 Esta semana nos familiarizamos con el concepto de sistema operativo, así como varios de los sistemas más ampliamente utilizados en la programación de robots, como los son Linux, Git, y ROS, haciéndonos a la vez una idea básica de cómo dichos SO's logran crear una suerte de "puente" entre el hardware y el software de un robot. Además, aprendimos algunos comandos con los cuales administrar el software del _DuckieBot_. El desafío semanal correspondió a instalar un paquete de entrenamiento en la memoria del _DuckieBot_.
 
