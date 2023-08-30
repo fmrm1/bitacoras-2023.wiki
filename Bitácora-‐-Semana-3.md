@@ -1,0 +1,7 @@
+Esta semana nos familiarizamos con el concepto de sistema operativo, así como varios de los sistemas más ampliamente utilizados en la programación de robots, como los son Linux, Git, y ROS, haciéndonos a la vez una idea básica de cómo dichos SO's logran crear una suerte de "puente" entre el hardware y el software de un robot. Además, aprendimos algunos comandos con los cuales administrar el software del DuckieBot. El desafío semanal correspondió a instalar un paquete de entrenamiento en la memoria del DuckieBot.
+
+Para enfrentar el desafío, como grupo nos basamos estrictamente en las instrucciones del equipo de capacitación, puesto que esta sesión fue muy guiada. En general, sólo una persona estaba escribiendo comandos en el computador, puesto que el ritmo al que había que introducir dichas instrucciones era bajo, y estar cambiando de persona constantemente habría resultado engorroso y contraproducente.
+
+En general, los conceptos vistos en clases fueron bastante útiles, pues los comandos vistos resultaron ser absolutamente necesarios para navegar con un mínimo grado de soltura la consola de Linux. Respecto al proceso como tal, no hubo ninguna parte que destacara realmente por su dificultad. Sin embargo, hubieron ciertos problemas con algunos comandos que fueron resueltos rápidamente con la ayuda del equipo de capacitación.
+
+Los mayores aprendizajes que se pueden extraer de la experiencia son el adecuado uso de comandos básicos con los que navegar la consola de Linux.
