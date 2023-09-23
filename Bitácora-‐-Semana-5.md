@@ -1,1 +1,9 @@
-(Se me olvidó hacerla ._.XD)
+Esta semana se vio a grandes rasgos el concepto de visión computacional, poniendo énfasis en el proceso de abstracción utilizado para intentar darle a "entender" a una máquina sin razonamiento humano, el concepto de imagen. En este contexto, el desafío de la semana fue lograr hacer que el _DuckieBot_ detectara inmigrantes de _DuckieTown_ a través del color, usando para este propósito la cámara del vehículo.
+
+Esta semana, a diferencia de la anterior, el proceso de programación fue más expedito dado que como grupo nos encontramos más familiarizados con el software. Dicho esto, la mayor parte del trabajo pesado del código ya venía hecho en la plantilla facilitada por el equipo de capacitación, por lo que sólo tuvimos que crear un módulo adicional que se encargara de mostrar el proceso de detección mediante vídeo, y ajustar el rango de colores que la cámara del _DuckieBot_ detecta como inmigrantes.
+
+En esta capacitación, los conceptos vistos en clase fueron de utilidad dado que la información acerca de los distintos espacios de colores fue particularmente útil para ajustar los parámetros de detección de la cámara.
+
+En general, lo más complicado del desafío fue ajustar los parámetros de detección de la cámara, puesto que trabajar con espacios de colores resulta en general bastante poco intuitivo, y como grupo tuvimos que hacer mucha prueba y error hasta lograr encontrar un rango en el que se detectara satisfactoriamente a inmigrantes, y *sólo* a inmigrantes. También hubieron problemas con el tamaño del rectángulo generado al momento de la detección, pero un búsqueda en _Google_ logró solucionar este problema.
+
+Luego de completar el desafío, puedo decir que el mayor aprendizaje que saqué de esta experiencia fue mayor soltura con ROS, y mayor entendimiento sobre el funcionamiento de los espacios de colores, en particular, HSV.
