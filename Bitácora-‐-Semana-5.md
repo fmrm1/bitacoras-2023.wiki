@@ -4,6 +4,6 @@ Esta semana, a diferencia de la anterior, el proceso de programación fue más e
 
 En esta capacitación, los conceptos vistos en clase fueron de utilidad dado que la información acerca de los distintos espacios de colores fue particularmente útil para ajustar los parámetros de detección de la cámara.
 
-En general, lo más complicado del desafío fue ajustar los parámetros de detección de la cámara, puesto que trabajar con espacios de colores resulta en general bastante poco intuitivo, y como grupo tuvimos que hacer mucha prueba y error hasta lograr encontrar un rango en el que se detectara satisfactoriamente a inmigrantes, y *sólo* a inmigrantes. También hubieron problemas con el tamaño del rectángulo generado al momento de la detección, pero un búsqueda en _Google_ logró solucionar este problema.
+En general, lo más complicado del desafío fue ajustar los parámetros de detección de la cámara, puesto que trabajar con espacios de colores resulta en general bastante poco intuitivo, y como grupo tuvimos que hacer mucha prueba y error hasta lograr encontrar un rango en el que se detectara satisfactoriamente a inmigrantes, y **sólo** a inmigrantes. También hubieron problemas con el tamaño del rectángulo generado al momento de la detección, pero un búsqueda en _Google_ logró solucionar este problema.
 
 Luego de completar el desafío, puedo decir que el mayor aprendizaje que saqué de esta experiencia fue mayor soltura con ROS, y mayor entendimiento sobre el funcionamiento de los espacios de colores, en particular, HSV.
