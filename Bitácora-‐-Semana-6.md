@@ -1,0 +1,1 @@
+No asistí a esta capacitación por temas de salud.
